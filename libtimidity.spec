@@ -1,12 +1,12 @@
 Summary:	MIDI to WAVE converted library
 Summary(pl.UTF-8):	Biblioteka konwertująca MIDI do WAVE
 Name:		libtimidity
-Version:	0.2.7
+Version:	0.2.8
 Release:	1
 License:	LGPL v2.1+ or GPL v2+ or Artistic
 Group:		Libraries
 Source0:	https://downloads.sourceforge.net/libtimidity/%{name}-%{version}.tar.gz
-# Source0-md5:	dec3ce8839c73e251f8bfbf36fa878fd
+# Source0-md5:	4edcf5e12932a248613d4fb6762e2775
 URL:		https://libtimidity.sourceforge.net/
 # for noinst program
 #BuildRequires:	libao-devel
