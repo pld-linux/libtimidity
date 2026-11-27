@@ -34,7 +34,7 @@ funkcje do uzyskiwania metadanych z utworu MIDI.
 Summary:	Header files for libtimidity library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki libtimidity
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
 
 %description devel
 Header files for libtimidity library.
@@ -46,7 +46,7 @@ Pliki nagłówkowe biblioteki libtimidity.
 Summary:	Static libtimidity library
 Summary(pl.UTF-8):	Statyczna biblioteka libtimidity
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static libtimidity library.
@@ -79,12 +79,12 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc AUTHORS CHANGES COPYING README* TODO
-%attr(755,root,root) %{_libdir}/libtimidity.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libtimidity.so.2
+%{_libdir}/libtimidity.so.*.*.*
+%ghost %{_libdir}/libtimidity.so.2
 
 %files devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libtimidity.so
+%{_libdir}/libtimidity.so
 %{_includedir}/timidity.h
 %{_pkgconfigdir}/libtimidity.pc
 
